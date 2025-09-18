@@ -14,12 +14,14 @@
             <th>Email</th>
             <th>Feedback</th>
         </tr>
+        {% for i in val %} 
         <tr>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>{{ i.Date}}</td>
+            <td>{{ i.USERID.Name}}</td>
+            <td>{{ i.USERID.Email}}</td>
+            <td>{{ i.Feedback}}</td>
         </tr>
+        {% endfor %}
 
     </table>
 </body>

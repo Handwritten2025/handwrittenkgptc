@@ -6,7 +6,8 @@
     <title>login form</title>
 </head>
 <body>
-    <form action="">
+    <form method="post" action="">
+         {% csrf_token %}
         <label for="username">username
         </label>
         <input type="text" name="username"><br>
@@ -14,6 +15,6 @@
         </label>
         <input type="password" name="password"><br>
         <input type="submit" value="login">
-        </form>
+    </form>
 </body>
 </html>

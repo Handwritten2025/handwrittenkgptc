@@ -19,10 +19,14 @@ from django.urls import path
 from HwApp.views import*
 
 urlpatterns = [
-    path('LoginPage',LoginPage.as_view(),name="LoginPage"),
+    path('',LoginPage.as_view(),name="LoginPage"),
     path('SendReply',SendReplyPage.as_view(),name="SendReply"),
     path('ViewComplaint',ViewComplaintPage.as_view(),name="ViewComplaint"),
     path('ViewFeedback',ViewFeedbackPage.as_view(),name="ViewFeedback"),
     path('ViewUser',ViewUserPage.as_view(),name="ViewUser"),
-   
+    path('BlockUser/<int:id>',BlockUser.as_view(),name="BlockUser"),
+    path('UnblockUser/<int:id>',UnblockUser.as_view(),name="UnblockUser"),
+    path('DeleteUser/<int:id>',DeleteUser.as_view(),name="DeleteUser"),
+    path('AdminDash',AdminDashPage.as_view(),name="AdminDash"),
+  
 ]
